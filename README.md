@@ -44,7 +44,7 @@ pandas/
 │
 ├── 📁 Real-World EDA Projects
 │   ├── blinkit_sales_eda.ipynb         # Blinkit grocery sales, item visibility & outlet analysis
-│   ├── 02_patient_hypertension_eda.ipynb # Healthcare patient risk & demographic analysis
+│   ├── patient_hypertension_eda.ipynb    # Healthcare patient risk & demographic analysis
 │   └── 03_nyc_taxi_eda.ipynb           # NYC taxi trips, fare metrics, and mobility trends
 │
 ├── 📁 Interview Preparation
@@ -86,7 +86,7 @@ pandas/
   - Outlet tier analysis, establishment year trends, and outlet size correlation with revenue.
 
 #### 🏥 2. Patient Hypertension & Health Risk Analysis
-- **Notebook**: [02_patient_hypertension_eda.ipynb](./02_patient_hypertension_eda.ipynb)
+- **Notebook**: [patient_hypertension_eda.ipynb](./patient_hypertension_eda.ipynb)
 - **Dataset**: `patient_data.csv`
 - **Key Highlights**:
   - Demographic distribution and hypertension risk factor correlation.
